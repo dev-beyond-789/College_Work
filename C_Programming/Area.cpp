@@ -8,3 +8,4 @@ int main()
   printf("The area of the circle is %d",area);
   return 0;
 }
+
